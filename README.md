@@ -1,0 +1,1 @@
+# kota-detail-studio
